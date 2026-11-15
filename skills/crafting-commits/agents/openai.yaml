@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crafting Commits"
+  short_description: "Restructure a branch into a clean, reviewable commit history without changing content"
+  default_prompt: "Use $crafting-commits to turn the changes on this branch into a clean commit history for review."
